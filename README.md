@@ -11,10 +11,10 @@
 ## About the project
 
 **First Care Hospital** runs four branches in **Riyadh, Jeddah, Khobar and Abha**. This project turns the
-hospital's records on patients, spend, insurance approvals, satisfaction, clinics and complaints into:
+hospital's records on patients, spend, insurance approvals, satisfaction, clinics and complaints into an
+interactive bilingual dashboard, a self-contained analysis notebook and 18 figures.
 
-This project was developed as the final practical deliverable for the Data Visualization & Storytelling Course at **[@SDAIAAcademy](https://github.com/SDAIAAcademy)**
-.
+This project was developed as the final practical deliverable for the Data Visualization & Storytelling Course at **[@SDAIAAcademy](https://github.com/SDAIAAcademy)**.
 
 ---
 
@@ -40,7 +40,7 @@ This project was developed as the final practical deliverable for the Data Visua
 
 ## Key outputs and deliverables
 
-### Interactive executive dashboard (`dashboard/index.html`)
+### Interactive executive dashboard
 
 - **Bilingual:** Arabic (right to left) by default, English (left to right) with one click. Add `?lang=en`
   to the address to open it in English.
@@ -63,8 +63,8 @@ This project was developed as the final practical deliverable for the Data Visua
   - a table button flips any chart into its data table;
   - keyboard navigation works on the map and the branch list;
   - the layout adapts to phones.
-- **No libraries:** plain HTML, CSS and JavaScript. `build.py` generates `data.js` from the Python
-  pipeline, so the dashboard and the notebook always show the same numbers.
+- **No libraries:** plain HTML, CSS and JavaScript, built from the same numbers as the notebook, so the
+  dashboard and the notebook always agree.
 
 ### Executive KPIs (2025)
 
@@ -101,7 +101,7 @@ This project was developed as the final practical deliverable for the Data Visua
 
 ## Analysis and figures
 
-All figures are in [`figures/`](figures) and are rebuilt by `python build.py`. They share the dashboard's
+All figures are in [`figures/`](figures) and are rebuilt by running the notebook `first_care_hospital.ipynb`. They share the dashboard's
 dark theme and colour rules:
 
 - each branch keeps one colour wherever bars sit side by side;
@@ -199,7 +199,7 @@ inflated 3.88.
 **Counts favour large clinics; rates per 1,000 patients compare clinics fairly.**
 - Emergency leads on both: 800 complaints, or 30.1 per 1,000 patients.
 - Dental is third by count but second by rate (27.8).
-- Orthopedic is busy but rarely complained about (5.8).
+- Orthopedic is busy but rarely complained about (5.7).
 
 ### 11. Complaint rate and clinic size
 
