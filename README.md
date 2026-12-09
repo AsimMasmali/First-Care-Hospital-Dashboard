@@ -20,7 +20,7 @@ This project was developed as the final practical deliverable for the Data Visua
 
 ## Live dashboard
 
-**Open it here:** https://asimmasmali.github.io/first-care-hospital/
+**Open it here:** https://first-care-hospital.vercel.app
 
 You can also open `dashboard/index.html` in any browser. It needs no server and no installation.
 
