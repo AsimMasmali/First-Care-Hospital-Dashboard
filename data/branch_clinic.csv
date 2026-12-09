@@ -1,0 +1,21 @@
+branch,clinic,clinic_ar,patients,complaints,rate,published,published_rate
+Riyadh,Orthopedic,العظام,7717,61,7.905,True,7.905
+Riyadh,Dental,الأسنان,4035,54,13.383,True,13.383
+Riyadh,Physiotherapy,العلاج الطبيعي,5461,93,17.03,True,17.03
+Riyadh,Surgery,الجراحة,2030,29,14.286,True,14.286
+Riyadh,Emergency,الطوارئ,8107,361,44.529,True,44.529
+Jeddah,Orthopedic,العظام,3788,16,4.224,True,4.224
+Jeddah,Dental,الأسنان,3964,188,47.427,True,47.427
+Jeddah,Physiotherapy,العلاج الطبيعي,3068,31,10.104,True,10.104
+Jeddah,Surgery,الجراحة,1172,10,8.532,True,8.532
+Jeddah,Emergency,الطوارئ,7827,190,24.275,True,24.275
+Khobar,Orthopedic,العظام,4456,19,4.264,True,4.264
+Khobar,Dental,الأسنان,3179,81,25.48,True,25.48
+Khobar,Physiotherapy,العلاج الطبيعي,2302,20,8.688,True,8.688
+Khobar,Surgery,الجراحة,1064,9,8.459,False,
+Khobar,Emergency,الطوارئ,7421,175,23.582,True,23.582
+Abha,Orthopedic,العظام,1435,4,2.787,False,
+Abha,Dental,الأسنان,1427,27,18.921,True,18.921
+Abha,Physiotherapy,العلاج الطبيعي,886,6,6.772,False,
+Abha,Surgery,الجراحة,497,2,4.024,False,
+Abha,Emergency,الطوارئ,3243,74,22.818,True,22.818

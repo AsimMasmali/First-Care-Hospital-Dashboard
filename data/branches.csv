@@ -1,0 +1,5 @@
+branch,branch_ar,lat,lon,patients_2024,patients_2025,spend_sar,insurance_approval_pct,satisfaction_2024,satisfaction_2025,spend_per_patient,patients_change_pct,complaints_2025,complaint_rate
+Riyadh,الرياض,24.7136,46.6753,28000,27350,500000,90,3.0,3.1,18.28,-2.3,598,21.865
+Jeddah,جدة,21.4858,39.1925,18400,19819,350000,75,3.8,3.9,17.66,7.7,435,21.949
+Khobar,الخبر,26.2172,50.1971,19000,18422,320000,95,4.1,4.2,17.37,-3.0,304,16.502
+Abha,أبها,18.2164,42.5053,8000,7488,70000,30,4.2,4.3,9.35,-6.4,113,15.091

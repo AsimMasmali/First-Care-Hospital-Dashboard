@@ -1,0 +1,6 @@
+clinic,clinic_ar,patients,complaints,rate,share_of_patients_pct,share_of_complaints_pct
+Orthopedic,العظام,17396,100,5.748,23.8,6.9
+Dental,الأسنان,12605,350,27.767,17.2,24.1
+Physiotherapy,العلاج الطبيعي,11717,150,12.802,16.0,10.3
+Surgery,الجراحة,4763,50,10.498,6.5,3.4
+Emergency,الطوارئ,26598,800,30.077,36.4,55.2
