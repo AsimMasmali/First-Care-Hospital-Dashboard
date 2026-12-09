@@ -22,8 +22,6 @@ This project was developed as the final practical deliverable for the Data Visua
 
 **Open it here:** https://first-care-hospital.vercel.app
 
-You can also open `dashboard/index.html` in any browser. It needs no server and no installation.
-
 ### Dashboard preview
 
 **Overview: headline figures for all four branches**
